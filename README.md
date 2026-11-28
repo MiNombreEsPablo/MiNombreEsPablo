@@ -1,17 +1,17 @@
 # Hey, I'm Pablo 👋
-Welcome to my GitHub profile!
 
-I'm a full stack developer, with expertise in strategic project management and web development.
-I've successfully scaled startups by implementing data-driven strategies. I'm looking to put my business and technical skills to use as a full stack developer.
+Product Owner and Industrial Engineer based in Hamburg. I like building things at the edge of business and code: scaling startups with data-driven strategy, and shipping my own tools on the side.
 
-## 💬 Let's Connect
+## 🛠 Recent projects
 
-Feel free to reach out if you want to collaborate, have questions, or just want to chat. You can find me on:
+- [dotlab](https://github.com/MiNombreEsPablo/dotlab): Y2K-style label designer for the ORGBRO T003 thermal printer (text, QR, images, Japanese fonts; Linux/Windows/macOS)
+- [ov05c10-svp7500-workaround](https://github.com/MiNombreEsPablo/ov05c10-svp7500-workaround): fix for the OV05C10 camera stream-on crash on Linux (Dell Pro 14 Plus)
+- [bugueno.co](https://bugueno.co): my personal site
 
-- [LinkedIn](https://www.linkedin.com/in/pablobugueno/)
-- [Instagram](https://www.instagram.com/minombreespablo/)
+## 💬 Let's connect
 
-## ⚡ Fun Facts
+[Website](https://bugueno.co) · [LinkedIn](https://www.linkedin.com/in/pablobugueno) · [YouTube](https://www.minombreespablo.com) (Spanish, life in Japan and Pokémon) · [Instagram](https://www.instagram.com/minombreespablo/)
 
-- I have a [YouTube channel](https://www.minombreespablo.com) (in spanish) about life in Japan and Pokémon Stuff.
-- I *really* like technology, in fact I have an RFID implant on my right hand 🤖.
+## ⚡ Fun fact
+
+I have an RFID implant in my right hand 🤖
