@@ -6,7 +6,6 @@ Product Owner and Industrial Engineer based in Hamburg. I like building things a
 
 - [dotlab](https://github.com/MiNombreEsPablo/dotlab): Y2K-style label designer for the ORGBRO T003 thermal printer (text, QR, images, Japanese fonts; Linux/Windows/macOS)
 - [ov05c10-svp7500-workaround](https://github.com/MiNombreEsPablo/ov05c10-svp7500-workaround): fix for the OV05C10 camera stream-on crash on Linux (Dell Pro 14 Plus)
-- [bugueno.co](https://bugueno.co): my personal site
 
 ## 💬 Let's connect
 
